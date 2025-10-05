@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run uvicorn with debugpy (reload)",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "-m", "debugpy", "--listen", "5678", "--wait-for-client",
+        "-m", "uvicorn", "main:app",
+        "--host", "0.0.0.0", "--port", "8000", "--reload"
+      ],
+      "options": {
+        "env": {
+          "PYTHONUNBUFFERED": "1"
+        }
+      },
+      "problemMatcher": []
+    }
+  ]
+}
